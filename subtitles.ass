@@ -1,0 +1,177 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Aeydam,Anton,64,&H00FFFFFF,&H0000FFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,2,2,60,60,400,1
+Style: Watermark,Anton,30,&H8CFFFFFF,&H8CFFFFFF,&HC8000000,&HFF000000,0,0,0,0,100,100,1,0,1,2,0,2,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:57.90,Watermark,,0,0,0,,{\pos(540,1632)}@aeydmotion
+Dialogue: 0,0:00:00.01,0:00:00.40,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Hunters{\c&HFFFFFF&} found
+Dialogue: 0,0:00:00.40,0:00:00.88,Aeydam,,0,0,0,,{\pos(540,1568)}Hunters {\c&H00FFFF&}found{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.88,0:00:00.90,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}a{\c&HFFFFFF&} human
+Dialogue: 0,0:00:00.90,0:00:01.40,Aeydam,,0,0,0,,{\pos(540,1568)}a {\c&H00FFFF&}human{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.40,0:00:01.55,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}boy{\c&HFFFFFF&} living
+Dialogue: 0,0:00:01.55,0:00:01.89,Aeydam,,0,0,0,,{\pos(540,1568)}boy {\c&H00FFFF&}living{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.89,0:00:02.12,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}with{\c&HFFFFFF&} wolves
+Dialogue: 0,0:00:02.12,0:00:02.72,Aeydam,,0,0,0,,{\pos(540,1568)}with {\c&H00FFFF&}wolves{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.72,0:00:02.97,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}and{\c&HFFFFFF&} he
+Dialogue: 0,0:00:02.97,0:00:03.28,Aeydam,,0,0,0,,{\pos(540,1568)}and {\c&H00FFFF&}he{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.28,0:00:03.53,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}walked{\c&HFFFFFF&} on
+Dialogue: 0,0:00:03.53,0:00:03.72,Aeydam,,0,0,0,,{\pos(540,1568)}walked {\c&H00FFFF&}on{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.72,0:00:03.80,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}all{\c&HFFFFFF&} fours
+Dialogue: 0,0:00:03.80,0:00:04.62,Aeydam,,0,0,0,,{\pos(540,1568)}all {\c&H00FFFF&}fours{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.89,0:00:05.00,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}In{\c&HFFFFFF&} February
+Dialogue: 0,0:00:05.00,0:00:05.49,Aeydam,,0,0,0,,{\pos(540,1568)}In {\c&H00FFFF&}February{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.49,0:00:05.81,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}eighteen{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.81,0:00:06.63,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}sixty-seven{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.63,0:00:07.05,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}hunters{\c&HFFFFFF&} in
+Dialogue: 0,0:00:07.05,0:00:07.18,Aeydam,,0,0,0,,{\pos(540,1568)}hunters {\c&H00FFFF&}in{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.18,0:00:07.56,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}northern{\c&HFFFFFF&} India
+Dialogue: 0,0:00:07.56,0:00:07.96,Aeydam,,0,0,0,,{\pos(540,1568)}northern {\c&H00FFFF&}India{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.96,0:00:08.31,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}tracked{\c&HFFFFFF&} a
+Dialogue: 0,0:00:08.31,0:00:08.32,Aeydam,,0,0,0,,{\pos(540,1568)}tracked {\c&H00FFFF&}a{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.32,0:00:08.65,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}wolf{\c&HFFFFFF&} to
+Dialogue: 0,0:00:08.65,0:00:08.86,Aeydam,,0,0,0,,{\pos(540,1568)}wolf {\c&H00FFFF&}to{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.86,0:00:08.91,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}a{\c&HFFFFFF&} cave
+Dialogue: 0,0:00:08.91,0:00:09.51,Aeydam,,0,0,0,,{\pos(540,1568)}a {\c&H00FFFF&}cave{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.69,0:00:10.19,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Something{\c&HFFFFFF&} strange
+Dialogue: 0,0:00:10.19,0:00:10.99,Aeydam,,0,0,0,,{\pos(540,1568)}Something {\c&H00FFFF&}strange{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.99,0:00:11.29,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}followed{\c&HFFFFFF&} it
+Dialogue: 0,0:00:11.29,0:00:11.40,Aeydam,,0,0,0,,{\pos(540,1568)}followed {\c&H00FFFF&}it{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.40,0:00:12.17,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}inside{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.36,0:00:12.44,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}They{\c&HFFFFFF&} smoked
+Dialogue: 0,0:00:12.44,0:00:12.81,Aeydam,,0,0,0,,{\pos(540,1568)}They {\c&H00FFFF&}smoked{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.81,0:00:12.91,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}the{\c&HFFFFFF&} cave
+Dialogue: 0,0:00:12.91,0:00:13.08,Aeydam,,0,0,0,,{\pos(540,1568)}the {\c&H00FFFF&}cave{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.08,0:00:13.47,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}out{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.47,0:00:13.63,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}and{\c&HFFFFFF&} what
+Dialogue: 0,0:00:13.63,0:00:13.74,Aeydam,,0,0,0,,{\pos(540,1568)}and {\c&H00FFFF&}what{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.74,0:00:14.48,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}emerged{\c&HFFFFFF&} was
+Dialogue: 0,0:00:14.48,0:00:14.66,Aeydam,,0,0,0,,{\pos(540,1568)}emerged {\c&H00FFFF&}was{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.66,0:00:15.33,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}not{\c&HFFFFFF&} an
+Dialogue: 0,0:00:15.33,0:00:15.42,Aeydam,,0,0,0,,{\pos(540,1568)}not {\c&H00FFFF&}an{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.42,0:00:16.06,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}animal{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.49,0:00:16.56,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}It{\c&HFFFFFF&} was
+Dialogue: 0,0:00:16.56,0:00:17.01,Aeydam,,0,0,0,,{\pos(540,1568)}It {\c&H00FFFF&}was{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.24,0:00:17.65,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}a{\c&HFFFFFF&} boy
+Dialogue: 0,0:00:17.65,0:00:18.13,Aeydam,,0,0,0,,{\pos(540,1568)}a {\c&H00FFFF&}boy{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.13,0:00:18.41,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}about{\c&HFFFFFF&} six
+Dialogue: 0,0:00:18.41,0:00:18.76,Aeydam,,0,0,0,,{\pos(540,1568)}about {\c&H00FFFF&}six{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.76,0:00:18.99,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}years{\c&HFFFFFF&} old
+Dialogue: 0,0:00:18.99,0:00:19.55,Aeydam,,0,0,0,,{\pos(540,1568)}years {\c&H00FFFF&}old{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.56,0:00:19.99,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}growling{\c&HFFFFFF&} and
+Dialogue: 0,0:00:19.99,0:00:20.18,Aeydam,,0,0,0,,{\pos(540,1568)}growling {\c&H00FFFF&}and{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.18,0:00:20.52,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}biting{\c&HFFFFFF&} the
+Dialogue: 0,0:00:20.52,0:00:20.76,Aeydam,,0,0,0,,{\pos(540,1568)}biting {\c&H00FFFF&}the{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.76,0:00:20.93,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}men{\c&HFFFFFF&} who
+Dialogue: 0,0:00:20.93,0:00:21.08,Aeydam,,0,0,0,,{\pos(540,1568)}men {\c&H00FFFF&}who{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.08,0:00:21.50,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}grabbed{\c&HFFFFFF&} him
+Dialogue: 0,0:00:21.50,0:00:21.87,Aeydam,,0,0,0,,{\pos(540,1568)}grabbed {\c&H00FFFF&}him{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.17,0:00:22.29,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}They{\c&HFFFFFF&} took
+Dialogue: 0,0:00:22.29,0:00:22.56,Aeydam,,0,0,0,,{\pos(540,1568)}They {\c&H00FFFF&}took{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.56,0:00:22.81,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}him{\c&HFFFFFF&} to
+Dialogue: 0,0:00:22.81,0:00:23.03,Aeydam,,0,0,0,,{\pos(540,1568)}him {\c&H00FFFF&}to{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.03,0:00:23.09,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}an{\c&HFFFFFF&} orphanage
+Dialogue: 0,0:00:23.09,0:00:23.61,Aeydam,,0,0,0,,{\pos(540,1568)}an {\c&H00FFFF&}orphanage{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.61,0:00:23.74,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}near{\c&HFFFFFF&} Agra
+Dialogue: 0,0:00:23.74,0:00:24.20,Aeydam,,0,0,0,,{\pos(540,1568)}near {\c&H00FFFF&}Agra{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.43,0:00:24.56,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}He{\c&HFFFFFF&} had
+Dialogue: 0,0:00:24.56,0:00:24.74,Aeydam,,0,0,0,,{\pos(540,1568)}He {\c&H00FFFF&}had{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.74,0:00:24.88,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}no{\c&HFFFFFF&} name
+Dialogue: 0,0:00:24.88,0:00:25.48,Aeydam,,0,0,0,,{\pos(540,1568)}no {\c&H00FFFF&}name{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.51,0:00:25.67,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}so{\c&HFFFFFF&} they
+Dialogue: 0,0:00:25.67,0:00:25.92,Aeydam,,0,0,0,,{\pos(540,1568)}so {\c&H00FFFF&}they{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.92,0:00:26.26,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}named{\c&HFFFFFF&} him
+Dialogue: 0,0:00:26.26,0:00:26.34,Aeydam,,0,0,0,,{\pos(540,1568)}named {\c&H00FFFF&}him{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.34,0:00:26.57,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Dina{\c&HFFFFFF&} Sanichar
+Dialogue: 0,0:00:26.57,0:00:27.35,Aeydam,,0,0,0,,{\pos(540,1568)}Dina {\c&H00FFFF&}Sanichar{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.35,0:00:27.60,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}after{\c&HFFFFFF&} Saturday
+Dialogue: 0,0:00:27.60,0:00:28.22,Aeydam,,0,0,0,,{\pos(540,1568)}after {\c&H00FFFF&}Saturday{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.22,0:00:28.32,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}the{\c&HFFFFFF&} day
+Dialogue: 0,0:00:28.32,0:00:28.48,Aeydam,,0,0,0,,{\pos(540,1568)}the {\c&H00FFFF&}day{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.48,0:00:28.53,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}he{\c&HFFFFFF&} arrived
+Dialogue: 0,0:00:28.53,0:00:29.17,Aeydam,,0,0,0,,{\pos(540,1568)}he {\c&H00FFFF&}arrived{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.62,0:00:29.77,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}For{\c&HFFFFFF&} years
+Dialogue: 0,0:00:29.77,0:00:30.49,Aeydam,,0,0,0,,{\pos(540,1568)}For {\c&H00FFFF&}years{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.49,0:00:30.60,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}he{\c&HFFFFFF&} ate
+Dialogue: 0,0:00:30.60,0:00:30.86,Aeydam,,0,0,0,,{\pos(540,1568)}he {\c&H00FFFF&}ate{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.86,0:00:31.05,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}raw{\c&HFFFFFF&} meat
+Dialogue: 0,0:00:31.05,0:00:31.72,Aeydam,,0,0,0,,{\pos(540,1568)}raw {\c&H00FFFF&}meat{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.72,0:00:32.12,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}gnawed{\c&HFFFFFF&} bones
+Dialogue: 0,0:00:32.12,0:00:32.33,Aeydam,,0,0,0,,{\pos(540,1568)}gnawed {\c&H00FFFF&}bones{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.33,0:00:32.62,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}and{\c&HFFFFFF&} howled
+Dialogue: 0,0:00:32.62,0:00:33.07,Aeydam,,0,0,0,,{\pos(540,1568)}and {\c&H00FFFF&}howled{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.07,0:00:33.40,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}instead{\c&HFFFFFF&} of
+Dialogue: 0,0:00:33.40,0:00:33.48,Aeydam,,0,0,0,,{\pos(540,1568)}instead {\c&H00FFFF&}of{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.48,0:00:34.51,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}speaking{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.80,0:00:34.85,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}The{\c&HFFFFFF&} missionaries
+Dialogue: 0,0:00:34.85,0:00:35.42,Aeydam,,0,0,0,,{\pos(540,1568)}The {\c&H00FFFF&}missionaries{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.42,0:00:35.67,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}tried{\c&HFFFFFF&} to
+Dialogue: 0,0:00:35.67,0:00:35.77,Aeydam,,0,0,0,,{\pos(540,1568)}tried {\c&H00FFFF&}to{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.77,0:00:35.91,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}teach{\c&HFFFFFF&} him
+Dialogue: 0,0:00:35.91,0:00:36.06,Aeydam,,0,0,0,,{\pos(540,1568)}teach {\c&H00FFFF&}him{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.06,0:00:36.68,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}language{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.70,0:00:36.82,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}They{\c&HFFFFFF&} tried
+Dialogue: 0,0:00:36.82,0:00:37.03,Aeydam,,0,0,0,,{\pos(540,1568)}They {\c&H00FFFF&}tried{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.03,0:00:37.41,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}for{\c&HFFFFFF&} more
+Dialogue: 0,0:00:37.41,0:00:37.57,Aeydam,,0,0,0,,{\pos(540,1568)}for {\c&H00FFFF&}more{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.57,0:00:37.71,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}than{\c&HFFFFFF&} twenty
+Dialogue: 0,0:00:37.71,0:00:38.09,Aeydam,,0,0,0,,{\pos(540,1568)}than {\c&H00FFFF&}twenty{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.09,0:00:38.73,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}years{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.77,0:00:38.87,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}He{\c&HFFFFFF&} never
+Dialogue: 0,0:00:38.87,0:00:39.33,Aeydam,,0,0,0,,{\pos(540,1568)}He {\c&H00FFFF&}never{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.33,0:00:39.48,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}learned{\c&HFFFFFF&} to
+Dialogue: 0,0:00:39.48,0:00:39.66,Aeydam,,0,0,0,,{\pos(540,1568)}learned {\c&H00FFFF&}to{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.66,0:00:40.17,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}speak{\c&HFFFFFF&} a
+Dialogue: 0,0:00:40.17,0:00:40.24,Aeydam,,0,0,0,,{\pos(540,1568)}speak {\c&H00FFFF&}a{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.24,0:00:40.73,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}single{\c&HFFFFFF&} word
+Dialogue: 0,0:00:40.73,0:00:41.24,Aeydam,,0,0,0,,{\pos(540,1568)}single {\c&H00FFFF&}word{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.24,0:00:41.95,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}properly{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.33,0:00:42.54,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Some{\c&HFFFFFF&} believe
+Dialogue: 0,0:00:42.54,0:00:42.79,Aeydam,,0,0,0,,{\pos(540,1568)}Some {\c&H00FFFF&}believe{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.79,0:00:42.98,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}his{\c&HFFFFFF&} story
+Dialogue: 0,0:00:42.98,0:00:43.21,Aeydam,,0,0,0,,{\pos(540,1568)}his {\c&H00FFFF&}story{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.21,0:00:43.46,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}helped{\c&HFFFFFF&} inspire
+Dialogue: 0,0:00:43.46,0:00:43.83,Aeydam,,0,0,0,,{\pos(540,1568)}helped {\c&H00FFFF&}inspire{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.83,0:00:44.34,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Mowgli{\c&HFFFFFF&} in
+Dialogue: 0,0:00:44.34,0:00:44.42,Aeydam,,0,0,0,,{\pos(540,1568)}Mowgli {\c&H00FFFF&}in{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.42,0:00:44.46,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}The{\c&HFFFFFF&} Jungle
+Dialogue: 0,0:00:44.46,0:00:44.75,Aeydam,,0,0,0,,{\pos(540,1568)}The {\c&H00FFFF&}Jungle{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.75,0:00:45.25,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Book{\c&HFFFFFF&}
+Dialogue: 0,0:00:45.62,0:00:46.10,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}But{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.21,0:00:46.30,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}the{\c&HFFFFFF&} real
+Dialogue: 0,0:00:46.30,0:00:46.57,Aeydam,,0,0,0,,{\pos(540,1568)}the {\c&H00FFFF&}real{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.57,0:00:47.03,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}story{\c&HFFFFFF&} had
+Dialogue: 0,0:00:47.03,0:00:47.13,Aeydam,,0,0,0,,{\pos(540,1568)}story {\c&H00FFFF&}had{\c&HFFFFFF&}
+Dialogue: 0,0:00:47.13,0:00:47.32,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}no{\c&HFFFFFF&} happy
+Dialogue: 0,0:00:47.32,0:00:47.77,Aeydam,,0,0,0,,{\pos(540,1568)}no {\c&H00FFFF&}happy{\c&HFFFFFF&}
+Dialogue: 0,0:00:47.77,0:00:48.41,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}ending{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.56,0:00:48.78,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Dina{\c&HFFFFFF&} Sanichar
+Dialogue: 0,0:00:48.78,0:00:49.32,Aeydam,,0,0,0,,{\pos(540,1568)}Dina {\c&H00FFFF&}Sanichar{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.32,0:00:49.55,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}died{\c&HFFFFFF&} in
+Dialogue: 0,0:00:49.55,0:00:49.67,Aeydam,,0,0,0,,{\pos(540,1568)}died {\c&H00FFFF&}in{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.67,0:00:49.98,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}eighteen{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.98,0:00:50.91,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}ninety-five{\c&HFFFFFF&}
+Dialogue: 0,0:00:51.07,0:00:51.41,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}still{\c&HFFFFFF&} caught
+Dialogue: 0,0:00:51.41,0:00:51.76,Aeydam,,0,0,0,,{\pos(540,1568)}still {\c&H00FFFF&}caught{\c&HFFFFFF&}
+Dialogue: 0,0:00:51.76,0:00:52.10,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}between{\c&HFFFFFF&} two
+Dialogue: 0,0:00:52.10,0:00:52.32,Aeydam,,0,0,0,,{\pos(540,1568)}between {\c&H00FFFF&}two{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.32,0:00:53.08,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}worlds{\c&HFFFFFF&}
+Dialogue: 0,0:00:53.19,0:00:53.38,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}never{\c&HFFFFFF&} fully
+Dialogue: 0,0:00:53.38,0:00:53.69,Aeydam,,0,0,0,,{\pos(540,1568)}never {\c&H00FFFF&}fully{\c&HFFFFFF&}
+Dialogue: 0,0:00:53.69,0:00:54.27,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}wolf{\c&HFFFFFF&}
+Dialogue: 0,0:00:54.42,0:00:54.64,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}never{\c&HFFFFFF&} fully
+Dialogue: 0,0:00:54.64,0:00:54.91,Aeydam,,0,0,0,,{\pos(540,1568)}never {\c&H00FFFF&}fully{\c&HFFFFFF&}
+Dialogue: 0,0:00:54.91,0:00:55.47,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}human{\c&HFFFFFF&}
+Dialogue: 0,0:00:56.09,0:00:56.27,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Don't{\c&HFFFFFF&} forget
+Dialogue: 0,0:00:56.27,0:00:56.45,Aeydam,,0,0,0,,{\pos(540,1568)}Don't {\c&H00FFFF&}forget{\c&HFFFFFF&}
+Dialogue: 0,0:00:56.45,0:00:56.52,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}to{\c&HFFFFFF&} follow
+Dialogue: 0,0:00:56.52,0:00:56.90,Aeydam,,0,0,0,,{\pos(540,1568)}to {\c&H00FFFF&}follow{\c&HFFFFFF&}
+Dialogue: 0,0:00:56.90,0:00:57.51,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}@aeydmotion{\c&HFFFFFF&}
